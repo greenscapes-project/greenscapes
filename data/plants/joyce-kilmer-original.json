@@ -1,0 +1,1397 @@
+{
+    "plants": [
+        {
+            "type_name": "smalltree",
+            "lon": -73.92223303187367,
+            "lat": 40.82992675264396,
+            "scale": 0.656,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92219922271346,
+            "lat": 40.82978311495173,
+            "scale": 0.4905,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92204970606326,
+            "lat": 40.82979498407767,
+            "scale": 0.5307,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92215309016758,
+            "lat": 40.82985832657033,
+            "scale": 0.5019,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92247734684167,
+            "lat": 40.82942567930935,
+            "scale": 0.6199,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92261014509104,
+            "lat": 40.829435662451864,
+            "scale": 0.4199,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92243050981747,
+            "lat": 40.8295117802777,
+            "scale": 0.4011,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92255671201491,
+            "lat": 40.8295492512056,
+            "scale": 0.6698,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92249093190414,
+            "lat": 40.829583183567884,
+            "scale": 0.5005,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92237274995345,
+            "lat": 40.8295993479717,
+            "scale": 0.4053,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92222453767624,
+            "lat": 40.82964074369637,
+            "scale": 0.6073,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92246686217524,
+            "lat": 40.82964126921401,
+            "scale": 0.4756,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92214678588681,
+            "lat": 40.82968888031262,
+            "scale": 0.5059,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92232745201396,
+            "lat": 40.82969108164148,
+            "scale": 0.6817,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92248005842036,
+            "lat": 40.82970517105916,
+            "scale": 0.428,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92243079496143,
+            "lat": 40.82974609066038,
+            "scale": 0.4101,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92241626794714,
+            "lat": 40.829800656380584,
+            "scale": 0.6358,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92236756045145,
+            "lat": 40.82985980688778,
+            "scale": 0.5225,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92230347667702,
+            "lat": 40.82977680086357,
+            "scale": 0.5662,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92183157142401,
+            "lat": 40.82974618947503,
+            "scale": 0.5018,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92172576844723,
+            "lat": 40.82964128891729,
+            "scale": 0.6981,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92160304027936,
+            "lat": 40.82970024465395,
+            "scale": 0.463,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92171663892616,
+            "lat": 40.82970158448122,
+            "scale": 0.429,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92192197293657,
+            "lat": 40.82969408596095,
+            "scale": 0.693,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92195999217482,
+            "lat": 40.82968232784715,
+            "scale": 0.5612,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92188458328994,
+            "lat": 40.829671441006276,
+            "scale": 0.6313,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92205369928752,
+            "lat": 40.82963885413161,
+            "scale": 0.4294,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9221169463487,
+            "lat": 40.829623038302145,
+            "scale": 0.4952,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92190428057988,
+            "lat": 40.82904549914731,
+            "scale": 0.5509,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92203228237027,
+            "lat": 40.82907691603163,
+            "scale": 0.4817,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92188420714785,
+            "lat": 40.82912658428063,
+            "scale": 0.486,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92174467664746,
+            "lat": 40.8291462148698,
+            "scale": 0.6846,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92165376255205,
+            "lat": 40.82924148232139,
+            "scale": 0.4247,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92176203957914,
+            "lat": 40.82930552998907,
+            "scale": 0.448,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92160432992978,
+            "lat": 40.829364436728696,
+            "scale": 0.5021,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92175451038408,
+            "lat": 40.82937808871401,
+            "scale": 0.6752,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92167375966297,
+            "lat": 40.829443958261294,
+            "scale": 0.6626,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92154093387069,
+            "lat": 40.82949260897794,
+            "scale": 0.6564,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92163093271606,
+            "lat": 40.82951955373591,
+            "scale": 0.491,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92149002520596,
+            "lat": 40.82957812326588,
+            "scale": 0.5525,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92157427954857,
+            "lat": 40.82959766386509,
+            "scale": 0.4545,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92146636408252,
+            "lat": 40.82962877898249,
+            "scale": 0.6834,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92181947740742,
+            "lat": 40.829564046759316,
+            "scale": 0.4388,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92218350358674,
+            "lat": 40.82954317683454,
+            "scale": 0.6095,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92232508698147,
+            "lat": 40.82947780906219,
+            "scale": 0.4618,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92187130719473,
+            "lat": 40.82942569719515,
+            "scale": 0.6559,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92189630482571,
+            "lat": 40.82948339459293,
+            "scale": 0.6089,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9220331296723,
+            "lat": 40.82931287112123,
+            "scale": 0.463,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92216075866452,
+            "lat": 40.82934828581513,
+            "scale": 0.5123,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92221084981838,
+            "lat": 40.82940541479272,
+            "scale": 0.6302,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92237110517512,
+            "lat": 40.82938946354545,
+            "scale": 0.5354,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92252702054276,
+            "lat": 40.82933766217206,
+            "scale": 0.4868,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92188191287038,
+            "lat": 40.82933682444767,
+            "scale": 0.5331,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92269920205426,
+            "lat": 40.82933385269317,
+            "scale": 0.4221,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92242415808002,
+            "lat": 40.82883961445164,
+            "scale": 0.6646,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92244394469351,
+            "lat": 40.82895915435677,
+            "scale": 0.4374,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92252790558496,
+            "lat": 40.8290398774305,
+            "scale": 0.6173,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92269366680087,
+            "lat": 40.8290748228283,
+            "scale": 0.4856,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92252181121926,
+            "lat": 40.82911694055967,
+            "scale": 0.6818,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92262890009336,
+            "lat": 40.82915220583137,
+            "scale": 0.5975,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9227924535251,
+            "lat": 40.829160170713244,
+            "scale": 0.4496,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92245847641887,
+            "lat": 40.82922682516659,
+            "scale": 0.617,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9227336808472,
+            "lat": 40.82923649610951,
+            "scale": 0.4012,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92257934830342,
+            "lat": 40.82924571973053,
+            "scale": 0.5748,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92242470847549,
+            "lat": 40.829299837212844,
+            "scale": 0.6556,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92198055896762,
+            "lat": 40.82922009151128,
+            "scale": 0.6392,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9218431907523,
+            "lat": 40.829212414314284,
+            "scale": 0.6729,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92227795286131,
+            "lat": 40.82900323155665,
+            "scale": 0.668,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9221786233856,
+            "lat": 40.829053240165194,
+            "scale": 0.5225,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92231490942754,
+            "lat": 40.82910211937184,
+            "scale": 0.6798,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92233257870281,
+            "lat": 40.82919212336248,
+            "scale": 0.4095,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92205208578581,
+            "lat": 40.82918865860775,
+            "scale": 0.6699,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92213822707714,
+            "lat": 40.82915963447257,
+            "scale": 0.4151,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9228896603263,
+            "lat": 40.828483524096264,
+            "scale": 0.418,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92299901830674,
+            "lat": 40.82850471217789,
+            "scale": 0.6834,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92283495118345,
+            "lat": 40.82856383967628,
+            "scale": 0.6162,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92276454657178,
+            "lat": 40.828669062349505,
+            "scale": 0.4067,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92297167935226,
+            "lat": 40.82863484812204,
+            "scale": 0.4983,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92309019689873,
+            "lat": 40.828664155725505,
+            "scale": 0.5324,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92285984342247,
+            "lat": 40.828718993994094,
+            "scale": 0.5799,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92304856302634,
+            "lat": 40.828758603537544,
+            "scale": 0.5322,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92283064298896,
+            "lat": 40.82880201374863,
+            "scale": 0.5694,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92294764118326,
+            "lat": 40.82878199665566,
+            "scale": 0.6183,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92283536391164,
+            "lat": 40.82888867354192,
+            "scale": 0.6065,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92293400284663,
+            "lat": 40.82891117552443,
+            "scale": 0.589,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92272522052872,
+            "lat": 40.82896751018429,
+            "scale": 0.6977,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9228099187062,
+            "lat": 40.828970979911745,
+            "scale": 0.5513,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92285913869598,
+            "lat": 40.82904147410351,
+            "scale": 0.4798,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92289578647835,
+            "lat": 40.829105804053185,
+            "scale": 0.4536,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9222194220778,
+            "lat": 40.82912982079609,
+            "scale": 0.6862,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92207379195004,
+            "lat": 40.82900192734605,
+            "scale": 0.4489,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92186850808638,
+            "lat": 40.82885956005778,
+            "scale": 0.6421,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92199154921002,
+            "lat": 40.82889209924167,
+            "scale": 0.6785,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92211906360971,
+            "lat": 40.82891228650266,
+            "scale": 0.5861,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92185255096508,
+            "lat": 40.828932389524816,
+            "scale": 0.6925,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9222370361212,
+            "lat": 40.82887248236861,
+            "scale": 0.422,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92298055830217,
+            "lat": 40.82884104987226,
+            "scale": 0.448,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92228080677543,
+            "lat": 40.828828371375515,
+            "scale": 0.6425,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9221954147916,
+            "lat": 40.82882329700504,
+            "scale": 0.4973,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92264889515987,
+            "lat": 40.8288196549313,
+            "scale": 0.6228,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92256516984929,
+            "lat": 40.82879534373672,
+            "scale": 0.6222,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92270541283415,
+            "lat": 40.82880140021041,
+            "scale": 0.5076,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92198247967353,
+            "lat": 40.828680180931435,
+            "scale": 0.4593,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92209797582595,
+            "lat": 40.82873005575874,
+            "scale": 0.5007,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9222106162739,
+            "lat": 40.828763706986315,
+            "scale": 0.5677,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92247025700362,
+            "lat": 40.82875678088276,
+            "scale": 0.6124,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92233735256407,
+            "lat": 40.82872317386691,
+            "scale": 0.4387,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92209697807714,
+            "lat": 40.82849280292855,
+            "scale": 0.5431,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9222578262954,
+            "lat": 40.82848098461951,
+            "scale": 0.6087,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92235166173572,
+            "lat": 40.82851993683854,
+            "scale": 0.5735,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92252577312311,
+            "lat": 40.82850525992161,
+            "scale": 0.673,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92267358939358,
+            "lat": 40.82854519463,
+            "scale": 0.6225,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92217417541833,
+            "lat": 40.8285435045191,
+            "scale": 0.4971,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92232078909345,
+            "lat": 40.828582741881476,
+            "scale": 0.6314,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92214247426425,
+            "lat": 40.828625269819526,
+            "scale": 0.5283,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92227843012392,
+            "lat": 40.82862722665068,
+            "scale": 0.5763,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9225067963827,
+            "lat": 40.8286155409232,
+            "scale": 0.4887,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92314084185546,
+            "lat": 40.82857671077794,
+            "scale": 0.4044,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92279039727542,
+            "lat": 40.828492690335786,
+            "scale": 0.6598,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92313550898862,
+            "lat": 40.82846529862141,
+            "scale": 0.4577,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92326280008184,
+            "lat": 40.828350828641575,
+            "scale": 0.6719,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92312479334106,
+            "lat": 40.82841804058157,
+            "scale": 0.4539,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92289300273164,
+            "lat": 40.82844935877596,
+            "scale": 0.5583,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92299780774263,
+            "lat": 40.82845160365338,
+            "scale": 0.4272,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92255795783606,
+            "lat": 40.82779689292706,
+            "scale": 0.4838,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92257788850382,
+            "lat": 40.82785779075172,
+            "scale": 0.5662,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92253483218943,
+            "lat": 40.827928507533414,
+            "scale": 0.6629,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92240026841375,
+            "lat": 40.8279457874619,
+            "scale": 0.4734,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9226243023975,
+            "lat": 40.8280130118454,
+            "scale": 0.6364,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.922495668209,
+            "lat": 40.828016128350455,
+            "scale": 0.5604,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92245448120627,
+            "lat": 40.82808991345251,
+            "scale": 0.5769,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92256603476713,
+            "lat": 40.82814093869626,
+            "scale": 0.69,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92229614862582,
+            "lat": 40.828137058435786,
+            "scale": 0.6054,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92240272327737,
+            "lat": 40.82816452977427,
+            "scale": 0.5456,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92255126653338,
+            "lat": 40.82820860381692,
+            "scale": 0.639,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92225904011008,
+            "lat": 40.828216347357284,
+            "scale": 0.4486,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92236149097006,
+            "lat": 40.82823531975746,
+            "scale": 0.6512,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92232635792479,
+            "lat": 40.82831019669589,
+            "scale": 0.5364,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92243304169664,
+            "lat": 40.82835108638611,
+            "scale": 0.5582,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92256400005584,
+            "lat": 40.82835412731277,
+            "scale": 0.4949,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92227169849143,
+            "lat": 40.828370845188566,
+            "scale": 0.4156,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92260930040378,
+            "lat": 40.828400898087324,
+            "scale": 0.5132,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92238793458526,
+            "lat": 40.82843044289486,
+            "scale": 0.4182,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92248285727757,
+            "lat": 40.82844689051813,
+            "scale": 0.6788,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92226735742562,
+            "lat": 40.82844673795062,
+            "scale": 0.6423,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92210026973419,
+            "lat": 40.82844056912313,
+            "scale": 0.4374,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92276035295936,
+            "lat": 40.82839075821969,
+            "scale": 0.6098,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9228961806744,
+            "lat": 40.82824513357105,
+            "scale": 0.5974,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92300540181382,
+            "lat": 40.82824696447046,
+            "scale": 0.5794,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9228729445279,
+            "lat": 40.828291518813984,
+            "scale": 0.6163,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9229696568259,
+            "lat": 40.82831242019451,
+            "scale": 0.4146,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92323528762807,
+            "lat": 40.82770930874777,
+            "scale": 0.5225,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92324325121226,
+            "lat": 40.827776531670935,
+            "scale": 0.4995,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92326083788707,
+            "lat": 40.827890621981545,
+            "scale": 0.4133,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9229723712021,
+            "lat": 40.82798516605421,
+            "scale": 0.6283,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92332531486522,
+            "lat": 40.827978558884524,
+            "scale": 0.4005,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92305839754263,
+            "lat": 40.82798823306651,
+            "scale": 0.471,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92337686800272,
+            "lat": 40.82806012423276,
+            "scale": 0.6096,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92329337545132,
+            "lat": 40.8281100831187,
+            "scale": 0.6691,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92309769066027,
+            "lat": 40.82810716727542,
+            "scale": 0.6435,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92319810231905,
+            "lat": 40.82813249327851,
+            "scale": 0.6704,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92316112229518,
+            "lat": 40.82821642373773,
+            "scale": 0.6474,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92330558511948,
+            "lat": 40.82821163941469,
+            "scale": 0.4899,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92233774969245,
+            "lat": 40.82805098368545,
+            "scale": 0.6993,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92320007325239,
+            "lat": 40.828031308434475,
+            "scale": 0.4534,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92357541490789,
+            "lat": 40.82790063594555,
+            "scale": 0.6703,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92268958727021,
+            "lat": 40.827892766415125,
+            "scale": 0.5183,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92286314182113,
+            "lat": 40.82765344518802,
+            "scale": 0.5628,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92275118958499,
+            "lat": 40.82777881745123,
+            "scale": 0.5432,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92335087337275,
+            "lat": 40.82764374315341,
+            "scale": 0.5101,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92357024975664,
+            "lat": 40.82767465185264,
+            "scale": 0.6657,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92339308437468,
+            "lat": 40.82772657738005,
+            "scale": 0.5843,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92263103566516,
+            "lat": 40.827727896462044,
+            "scale": 0.466,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9236719343787,
+            "lat": 40.827713212897585,
+            "scale": 0.5338,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92281214298391,
+            "lat": 40.827484246289835,
+            "scale": 0.4426,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92278704769618,
+            "lat": 40.8275504772325,
+            "scale": 0.697,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92263579767882,
+            "lat": 40.827567935343716,
+            "scale": 0.6471,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92351011658906,
+            "lat": 40.827589610366566,
+            "scale": 0.6305,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92300678559393,
+            "lat": 40.8275174429409,
+            "scale": 0.4332,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92349121804585,
+            "lat": 40.827493370672734,
+            "scale": 0.4563,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92318433394699,
+            "lat": 40.82749501584794,
+            "scale": 0.4455,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92384360104175,
+            "lat": 40.82749059316016,
+            "scale": 0.5028,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92385703184334,
+            "lat": 40.82745392929942,
+            "scale": 0.516,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92292716537447,
+            "lat": 40.82743324448131,
+            "scale": 0.5177,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.923061506355,
+            "lat": 40.82737798531776,
+            "scale": 0.4214,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92273033698919,
+            "lat": 40.82735415238652,
+            "scale": 0.5432,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92276604750684,
+            "lat": 40.82739778653956,
+            "scale": 0.4659,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92337429516806,
+            "lat": 40.82738424806568,
+            "scale": 0.6735,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.922918780385,
+            "lat": 40.82730031646961,
+            "scale": 0.5646,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92292655820184,
+            "lat": 40.82734747621675,
+            "scale": 0.4855,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92348754625843,
+            "lat": 40.82728547854299,
+            "scale": 0.4506,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92357793278097,
+            "lat": 40.827318741739646,
+            "scale": 0.5153,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92286231554067,
+            "lat": 40.82733754661222,
+            "scale": 0.5705,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9231458389833,
+            "lat": 40.82730210003867,
+            "scale": 0.5114,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92312460511916,
+            "lat": 40.8271827339508,
+            "scale": 0.6791,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.9230427921638,
+            "lat": 40.82715067379319,
+            "scale": 0.4306,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92322969447162,
+            "lat": 40.827202923017374,
+            "scale": 0.4633,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92305263739574,
+            "lat": 40.82725123530272,
+            "scale": 0.4756,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.92281621327679,
+            "lat": 40.827198730164355,
+            "scale": 0.6492,
+            "rotation": 0
+        }
+    ]
+}

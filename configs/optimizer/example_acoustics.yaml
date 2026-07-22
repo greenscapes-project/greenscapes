@@ -1,0 +1,51 @@
+# Acoustic-objective example on the small built-in test site. Requires the
+# `greenscapes` Python package importable by the interpreter below - run
+# from the repo root with the virtualenv ACTIVATED so `python` resolves to it.
+#
+#   greenscapes-engine optimize-inside --plants data/plants/test-site-plants.json \
+#       --parcel data/parcels/test-site.json --garden-size 100 \
+#       --config configs/optimizer/example_acoustics.yaml
+#
+# Note the explicit garden size (100): the test site uses local metric
+# coordinates, so the size cannot be derived from lat/lon bounds.
+
+output_dir: outputs/example_acoustics
+
+views_max: 0
+views_vectors_json: ""
+
+target_svf: 0.5
+target_fit: 0.0
+target_shadow: 2.0
+target_biomass: 3000
+svf_weight: 0.0
+fit_weight: 0.0
+shadow_weight: 1.0
+biomass_weight: 1.0
+
+# Acoustic-exposure objective (two-stage surrogate; see
+# python/greenscapes/acoustics/simulate.py and the paper's supplementary).
+species_db: data/species/species.json
+target_noise_reduction: 2.0
+noise_reduction_weight: 1.0
+acoustics_python: python
+acoustics_receiver_count: 8
+
+max_iters: 1
+sigma0: 0.2
+seed: 0
+asset_switch_hysteresis: 0.1
+scale_uniform: false
+scale_radius_min_mult: 0.3
+scale_radius_max_mult: 2.0
+scale_radius_min_abs: 0.2
+scale_radius_max_abs: 3.0
+scale_height_min_mult: 0.3
+scale_height_max_mult: 2.0
+scale_height_min_abs: 0.2
+scale_height_max_abs: 4.0
+reg: 0.001
+
+warmup_frames: 60
+settle_frames: 10
+save_step_images: false

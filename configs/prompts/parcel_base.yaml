@@ -1,0 +1,6 @@
+type: parcel
+
+arrangement_rules: |
+  - Shrubs: Dense distribution along the path, bordering it nicely.
+  - Small trees: Sparse arrangement along the street, on the same side where the path ends.
+  - Big trees: Moderate number, distributed randomly across the whole parcel behind the house - spread them out nicely, not clustered together.

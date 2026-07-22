@@ -1,0 +1,107 @@
+# Variant: shade-vs-biomass, frozen instances, no asset swapping.
+# This file controls `optimize-inside` evaluation + optimization.
+
+## Output
+output_dir: nice_park_outputs/biomass_vs_shadow_freeze_no_swap
+
+## Multi-view evaluation (optional)
+# If set, skyline metrics are computed across these views (instead of panorama).
+views_vectors_json: ../nice_park/3c_heatmap_vectors.json"
+views_vectors_image_width: 1024
+views_vectors_image_height: 1024
+views_vectors_padding_px: 17.0
+
+# Metric view render size (used by Cam_MetricView render target)
+views_image_width: 1024
+views_image_height: 1024
+
+# Views to use from file:
+# -1 = all views, 0 = disable views entirely, >0 = first N views
+views_max: 0
+
+# Used only if views_vectors_padding_px is not set; kept here for clarity.
+views_padding_px: 17.0
+
+# Frames to wait after moving per-view cameras before capture.
+views_settle_frames: 3
+
+# Upward pitch in degrees applied to all metric views.
+views_look_pitch_deg: 40.0
+
+## Candidate debug outputs
+save_candidate_views: false
+# If 0, save all candidates; otherwise save only the first N candidates per generation.
+save_candidate_views_max_per_gen: 0
+# If true, print per-candidate metrics lines during optimization.
+log_candidate_metrics: false
+
+## Metric extraction thresholds
+svf_black_tolerance: 0
+skyline_black_tolerance: 0
+
+## Skyline fit metric
+# Options:
+# - auto_fit (default): original flatness heuristic (flat_scale_px + flat_w1/w2/w3)
+# - target_line_mse: fit = MSE(skyline_y, a*x + b) using per-view lists below
+# - plant_tops_mse: fit = MSE(plant_top_y, a*x + b) using segmask colors + per-view target line
+skyline_fit_mode: target_line_mse
+
+# If true, normalizes MSE by (h-1)^2 so values are less dependent on resolution.
+skyline_fit_mse_normalize: false
+
+# Used by target_line_mse and plant_tops_mse: per-view target line y = a*x + b (pixel coordinates).
+# Index corresponds to view index in views_vectors_json (0-based).
+skyline_fit_target_line_a_list: [0.0, 0.0, 0.0]
+skyline_fit_target_line_b_list: [830.0, 768.0, 550.0]
+
+# If frequency and amplitude are > 0, fit becomes MSE to a target sine wave
+# around the target line. Frequency is in cycles per pixel; amplitude in pixels.
+skyline_fit_target_sine_frequency_list: [0.00085, 0.00085, 0.0004]
+skyline_fit_target_sine_amplitude_list: [70.0, 100.0, 320.0]
+# Optional per-view sine X-shift in pixels (phase shift via x -> x + shift). Defaults to 0.
+skyline_fit_target_sine_x_shift_list: [-300.0, -350.0, 400.0]
+
+## Optimization targets
+target_svf: 0.7
+target_fit: 0.0
+# Voxel shadow metric target (computed as `avg_column_shadow_sum` in `src/main.rs`).
+# This metric is recomputed per CMA-ES candidate after applying plant scales.
+target_shadow: 500.0
+#
+# Biomass metric target (computed as `biomass` in `src/main.rs`).
+# Biomass is simplified as summed occupied voxel volume (Solid/Top voxels only), in world units^3.
+target_biomass: 60188.0
+
+## Objective weights
+svf_weight: 0.0
+fit_weight: 0.0
+shadow_weight: 1.0
+biomass_weight: 1.0
+
+## CMA-ES parameters
+max_iters: 100
+sigma0: 0.3
+asset_switch_hysteresis: 9999990.1
+two_stage_uniform_iters: 0
+scale_radius_min_mult: 0.3
+scale_radius_max_mult: 2.0
+scale_radius_min_abs: 0.2
+scale_radius_max_abs: 3.0
+scale_height_min_mult: 0.3
+scale_height_max_mult: 2.0
+scale_height_min_abs: 0.2
+scale_height_max_abs: 4.0
+scale_uniform: true
+reg: 0.001
+seed: 0
+
+## Runtime / capture
+warmup_frames: 60
+settle_frames: 10
+save_step_images: true
+save_face_views: false
+
+## Capture camera position (world coordinates)
+camera_x: -8.59
+camera_y: 1.0
+camera_z: 7.5

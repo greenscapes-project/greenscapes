@@ -1,0 +1,13 @@
+type: park
+
+arrangement_rules: |
+  - STYLE: French Formal Garden (Jardin à la française) - Focus on symmetry, geometry, and strict proportion.
+  - GEOMETRY: Ignore natural scattering. Arrange all vegetation in strict geometric patterns (lines, grids, rectangles, circles).
+  - SEPARATION: STRICTLY ENFORCE gaps between every plant. Do not create solid lines. Every geometric shape must be made of individual, distinct dots (plants).
+  - AXIS & ALIGNMENT: Use the path as a central axis. Align trees in parallel rows (allées) along the path edges to create a grand perspective.
+  - BOSQUETS (GROVES): On larger grass areas, arrange Big Trees in perfect square or rectangular grids with clear spacing between canopies.
+  - PARTERRES: Use Shrubs to create geometric outlines (rectangles, circles) on open grass. IMPORTANT: These outlines must be dotted lines of separate shrubs, NOT continuous hedges.
+  - BOUNDARIES: Use Small Trees or rows of separate Shrubs to define outdoor rooms. Keep them distinct.
+  - SYMMETRY: Attempt to mirror the planting arrangement across the central axis where the path geometry allows.
+  - NO RANDOMNESS: Do not place any single isolated plant randomly. Every plant must be part of a larger geometric unit or line.
+

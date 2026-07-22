@@ -1,0 +1,34 @@
+﻿# Commercial 3D vegetation models and textures are not redistributable.
+# See scripts/make_placeholder_assets.py for the expected layout and how to
+# generate stand-in assets.
+engine/assets/models/
+engine/assets/models-real/
+engine/assets/images/
+
+# Build artifacts
+engine/target/
+*.lock
+!Cargo.lock
+
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+
+# Run outputs
+outputs/
+nice_park_outputs/
+voxels.json
+scene.obj
+camera_path.txt
+screenshot*.png
+optimizer_output*/
+
+# Environment / secrets
+.env
+
+# Editor and OS noise
+.DS_Store
+.idea/
+.vscode/

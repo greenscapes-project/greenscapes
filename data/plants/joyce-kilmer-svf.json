@@ -1,0 +1,802 @@
+{
+  "detector": "gemini",
+  "gemini_model": "gemini-3-pro-image-preview",
+  "plants": [
+    {
+      "lat": 40.829566223042605,
+      "lon": -73.92163583489383,
+      "rotation": 301.1,
+      "scale": 1.2882175643909544,
+      "scale_height": 1.2326231669489862,
+      "scale_radius": 1.3438119618329225,
+      "type_name": "smalltree",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82941926502944,
+      "lon": -73.9217163500978,
+      "rotation": 13.4,
+      "scale": 0.9070592316339396,
+      "scale_height": 0.7741249274492492,
+      "scale_radius": 1.03999353581863,
+      "type_name": "smalltree_10",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82927230701626,
+      "lon": -73.9217994625664,
+      "rotation": 255.4,
+      "scale": 0.7841038136488518,
+      "scale_height": 0.5050841219540994,
+      "scale_radius": 1.0631235053436043,
+      "type_name": "smalltree_25",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.829122287377814,
+      "lon": -73.92188257503501,
+      "rotation": 233.5,
+      "scale": 0.893598713457209,
+      "scale_height": 1.0363540538995426,
+      "scale_radius": 0.7508433730148752,
+      "type_name": "smalltree_30",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82897532936464,
+      "lon": -73.92196568750362,
+      "rotation": 37.3,
+      "scale": 1.0443264686752536,
+      "scale_height": 1.1222719052549082,
+      "scale_radius": 0.9663810320955988,
+      "type_name": "smalltree",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82882837135147,
+      "lon": -73.9220410081783,
+      "rotation": 120.3,
+      "scale": 1.0223893072943886,
+      "scale_height": 1.055270013340631,
+      "scale_radius": 0.989508601248146,
+      "type_name": "smalltree",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82863548895918,
+      "lon": -73.92215528782263,
+      "rotation": 144.7,
+      "scale": 1.1288582740544881,
+      "scale_height": 1.162300322997542,
+      "scale_radius": 1.095416225111434,
+      "type_name": "smalltree",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.828494654196554,
+      "lon": -73.92223320576196,
+      "rotation": 46.8,
+      "scale": 0.8021761948462188,
+      "scale_height": 0.7894554155472444,
+      "scale_radius": 0.8148969741451932,
+      "type_name": "smalltree",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82835075780866,
+      "lon": -73.92231372096592,
+      "rotation": 339.6,
+      "scale": 1.131917936793489,
+      "scale_height": 1.3542662139226747,
+      "scale_radius": 0.9095696596643035,
+      "type_name": "smalltree_30",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82820073817021,
+      "lon": -73.92239683343452,
+      "rotation": 111.3,
+      "scale": 1.0,
+      "type_name": "smalltree"
+    },
+    {
+      "lat": 40.82805071853176,
+      "lon": -73.92247734863848,
+      "rotation": 309.2,
+      "scale": 0.9269066985665961,
+      "scale_height": 0.850216569179671,
+      "scale_radius": 1.0035968279535212,
+      "type_name": "smalltree_13",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82790376051859,
+      "lon": -73.9225604611071,
+      "rotation": 30.6,
+      "scale": 0.8310752252199566,
+      "scale_height": 1.0100600998269154,
+      "scale_radius": 0.6520903506129978,
+      "type_name": "smalltree_30",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82775680250541,
+      "lon": -73.92264097631106,
+      "rotation": 250.0,
+      "scale": 1.1404273445871511,
+      "scale_height": 1.1471546909269823,
+      "scale_radius": 1.1336999982473197,
+      "type_name": "smalltree",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82760984449224,
+      "lon": -73.92272149151502,
+      "rotation": 53.6,
+      "scale": 0.9746578570250549,
+      "scale_height": 1.1778227987933105,
+      "scale_radius": 0.7714929152567993,
+      "type_name": "smalltree_30",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82745982485379,
+      "lon": -73.92280200671898,
+      "rotation": 245.2,
+      "scale": 1.127053615757913,
+      "scale_height": 1.2033716164428037,
+      "scale_radius": 1.0507356150730223,
+      "type_name": "smalltree",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82730980521534,
+      "lon": -73.92288771645224,
+      "rotation": 67.0,
+      "scale": 1.275598361372896,
+      "scale_height": 1.3340209018740736,
+      "scale_radius": 1.2171758208717183,
+      "type_name": "smalltree_24",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82983258444148,
+      "lon": -73.92237605531737,
+      "rotation": 249.7,
+      "scale": 0.8205702714941706,
+      "scale_height": 0.7846605697281583,
+      "scale_radius": 0.8564799732601829,
+      "type_name": "smalltree_13",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82968562642831,
+      "lon": -73.92246436231527,
+      "rotation": 259.1,
+      "scale": 1.091466851719809,
+      "scale_height": 1.0220288629240206,
+      "scale_radius": 1.1609048405155975,
+      "type_name": "smalltree_13",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82954173004041,
+      "lon": -73.92255266931316,
+      "rotation": 347.5,
+      "scale": 0.9665875101360294,
+      "scale_height": 0.9256585560827086,
+      "scale_radius": 1.0075164641893501,
+      "type_name": "smalltree_13",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.829397833652514,
+      "lon": -73.92263578178176,
+      "rotation": 56.2,
+      "scale": 1.0592656985148712,
+      "scale_height": 0.8475584079841634,
+      "scale_radius": 1.2709729890455788,
+      "type_name": "smalltree_28",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82924475238879,
+      "lon": -73.92271629698574,
+      "rotation": 181.3,
+      "scale": 0.9103313178875378,
+      "scale_height": 0.8276301710892926,
+      "scale_radius": 0.9930324646857831,
+      "type_name": "smalltree_13",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82909473275034,
+      "lon": -73.92280200671898,
+      "rotation": 81.4,
+      "scale": 1.0608359724274679,
+      "scale_height": 1.2011611711977226,
+      "scale_radius": 0.9205107736572131,
+      "type_name": "smalltree_30",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82890491198333,
+      "lon": -73.92291368909868,
+      "rotation": 150.1,
+      "scale": 1.1695618439821498,
+      "scale_height": 1.2716678684307159,
+      "scale_radius": 1.067455819533584,
+      "type_name": "smalltree",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.828764077220704,
+      "lon": -73.92300459336121,
+      "rotation": 53.5,
+      "scale": 1.2556243505353273,
+      "scale_height": 1.2572236675906387,
+      "scale_radius": 1.2540250334800158,
+      "type_name": "smalltree_24",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82861405758226,
+      "lon": -73.92309030309447,
+      "rotation": 284.4,
+      "scale": 1.1650812440064908,
+      "scale_height": 1.1862448726821362,
+      "scale_radius": 1.1439176153308455,
+      "type_name": "smalltree",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82847016119436,
+      "lon": -73.92317601282772,
+      "rotation": 270.4,
+      "scale": 0.9479587402392715,
+      "scale_height": 0.8701641087241796,
+      "scale_radius": 1.0257533717543634,
+      "type_name": "smalltree_13",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.828326264806456,
+      "lon": -73.92326431982562,
+      "rotation": 148.3,
+      "scale": 1.1241536219136845,
+      "scale_height": 0.8926620742188516,
+      "scale_radius": 1.3556451696085174,
+      "type_name": "smalltree_26",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82817012191746,
+      "lon": -73.92335522408816,
+      "rotation": 341.4,
+      "scale": 0.9716483863597642,
+      "scale_height": 1.0893111753076699,
+      "scale_radius": 0.8539855974118586,
+      "type_name": "smalltree_30",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82802316390429,
+      "lon": -73.92344093382141,
+      "rotation": 159.3,
+      "scale": 1.2390829607566431,
+      "scale_height": 1.1804959492836669,
+      "scale_radius": 1.2976699722296194,
+      "type_name": "smalltree_13",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82787926751639,
+      "lon": -73.92353183808396,
+      "rotation": 58.5,
+      "scale": 1.013074090884286,
+      "scale_height": 1.2501444401841169,
+      "scale_radius": 0.7760037415844552,
+      "type_name": "smalltree_30",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82772924787794,
+      "lon": -73.92362014508186,
+      "rotation": 18.7,
+      "scale": 1.3003440566425202,
+      "scale_height": 1.3235575013029892,
+      "scale_radius": 1.2771306119820511,
+      "type_name": "smalltree",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.82757922823949,
+      "lon": -73.9237058548151,
+      "rotation": 80.0,
+      "scale": 1.0616523274763243,
+      "scale_height": 0.7456535896644034,
+      "scale_radius": 1.377651065288245,
+      "type_name": "smalltree_25",
+      "type_name_original": "smalltree"
+    },
+    {
+      "lat": 40.8294468196569,
+      "lon": -73.9219293257986,
+      "rotation": 248.0,
+      "scale": 0.8328669992001768,
+      "scale_height": 0.8658035227603773,
+      "scale_radius": 0.7999304756399763,
+      "type_name": "bigtree",
+      "type_name_original": "bigtree"
+    },
+    {
+      "lat": 40.82956928466788,
+      "lon": -73.92229813737805,
+      "rotation": 233.0,
+      "scale": 1.0,
+      "type_name": "bigtree"
+    },
+    {
+      "lat": 40.82891409685915,
+      "lon": -73.92222021943873,
+      "rotation": 149.9,
+      "scale": 0.8604405753428571,
+      "scale_height": 0.7486913853500274,
+      "scale_radius": 0.9721897653356868,
+      "type_name": "bigtree",
+      "type_name_original": "bigtree"
+    },
+    {
+      "lat": 40.829051869996505,
+      "lon": -73.92258643375354,
+      "rotation": 154.7,
+      "scale": 0.713795072618176,
+      "scale_height": 0.86132927669862,
+      "scale_radius": 0.5662608685377319,
+      "type_name": "bigtree",
+      "type_name_original": "bigtree"
+    },
+    {
+      "lat": 40.82825584742515,
+      "lon": -73.92258903101818,
+      "rotation": 168.2,
+      "scale": 1.0,
+      "type_name": "bigtree"
+    },
+    {
+      "lat": 40.8283691275603,
+      "lon": -73.92295264806835,
+      "rotation": 322.6,
+      "scale": 1.0,
+      "type_name": "bigtree"
+    },
+    {
+      "lat": 40.82772924787794,
+      "lon": -73.92288771645224,
+      "rotation": 180.1,
+      "scale": 0.8830028669934938,
+      "scale_height": 1.1476996479614487,
+      "scale_radius": 0.6183060860255389,
+      "type_name": "bigtree",
+      "type_name_original": "bigtree"
+    },
+    {
+      "lat": 40.82785171288892,
+      "lon": -73.9232513335024,
+      "rotation": 23.5,
+      "scale": 1.126932416770632,
+      "scale_height": 1.2435985861689136,
+      "scale_radius": 1.0102662473723505,
+      "type_name": "bigtree",
+      "type_name_original": "bigtree"
+    },
+    {
+      "lat": 40.829400895277786,
+      "lon": -73.92202542459043,
+      "rotation": 185.5,
+      "scale": 0.8480831213353829,
+      "scale_height": 0.7633933371032244,
+      "scale_radius": 0.9327729055675413,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82942232665471,
+      "lon": -73.92207996714795,
+      "rotation": 148.0,
+      "scale": 0.9616839897287601,
+      "scale_height": 0.8031387733456021,
+      "scale_radius": 1.1202292061119181,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82944069640636,
+      "lon": -73.92213710697013,
+      "rotation": 203.8,
+      "scale": 0.9917357832340417,
+      "scale_height": 0.9576416759935131,
+      "scale_radius": 1.0258298904745702,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.829459066158,
+      "lon": -73.92218905226301,
+      "rotation": 94.3,
+      "scale": 0.8875861134772629,
+      "scale_height": 0.9355377959527666,
+      "scale_radius": 0.8396344310017592,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82928761514263,
+      "lon": -73.92196828476825,
+      "rotation": 330.3,
+      "scale": 1.1824442517734617,
+      "scale_height": 1.2612183160920138,
+      "scale_radius": 1.1036701874549095,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.829232505887695,
+      "lon": -73.92199945194399,
+      "rotation": 345.4,
+      "scale": 1.2850457096459338,
+      "scale_height": 1.5126995020115068,
+      "scale_radius": 1.0573919172803605,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82917433500748,
+      "lon": -73.92203061911972,
+      "rotation": 155.7,
+      "scale": 0.8103017010132479,
+      "scale_height": 0.7274713368628485,
+      "scale_radius": 0.8931320651636474,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.829122287377814,
+      "lon": -73.92206178629544,
+      "rotation": 81.3,
+      "scale": 1.0,
+      "type_name": "shrub"
+    },
+    {
+      "lat": 40.82906717812288,
+      "lon": -73.92208775894188,
+      "rotation": 305.4,
+      "scale": 0.9096476750805026,
+      "scale_height": 1.0250295896077768,
+      "scale_radius": 0.7942657605532284,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82900594561738,
+      "lon": -73.92212671791154,
+      "rotation": 114.2,
+      "scale": 0.7928611752762598,
+      "scale_height": 0.9357399767479637,
+      "scale_radius": 0.6499823738045559,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.828880418981136,
+      "lon": -73.92231631823056,
+      "rotation": 353.1,
+      "scale": 0.9895905973513965,
+      "scale_height": 0.9321523425734721,
+      "scale_radius": 1.047028852129321,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82889572710751,
+      "lon": -73.92237605531737,
+      "rotation": 87.2,
+      "scale": 1.1614225140340206,
+      "scale_height": 1.383180411192209,
+      "scale_radius": 0.939664616875832,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82891409685915,
+      "lon": -73.9224305978749,
+      "rotation": 226.0,
+      "scale": 1.0626562154335337,
+      "scale_height": 1.1638804811895151,
+      "scale_radius": 0.9614319496775521,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82892940498552,
+      "lon": -73.92248514043241,
+      "rotation": 253.1,
+      "scale": 1.145656326702622,
+      "scale_height": 1.0965510342140155,
+      "scale_radius": 1.1947616191912285,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.829400895277786,
+      "lon": -73.92233969361236,
+      "rotation": 151.8,
+      "scale": 0.8306852138343103,
+      "scale_height": 0.7741893340140438,
+      "scale_radius": 0.8871810936545768,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82934884764812,
+      "lon": -73.9223656662588,
+      "rotation": 120.1,
+      "scale": 1.1511199605309936,
+      "scale_height": 1.0566691688083214,
+      "scale_radius": 1.2455707522536659,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82929986164373,
+      "lon": -73.92239423616988,
+      "rotation": 355.1,
+      "scale": 1.0334245102658128,
+      "scale_height": 1.0754739049221473,
+      "scale_radius": 0.9913751156094783,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82924169076352,
+      "lon": -73.9224254033456,
+      "rotation": 330.6,
+      "scale": 0.9616296406967404,
+      "scale_height": 0.7799999612618732,
+      "scale_radius": 1.1432593201316077,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82918658150858,
+      "lon": -73.92245916778597,
+      "rotation": 102.6,
+      "scale": 0.8636836106296091,
+      "scale_height": 0.6649911438078031,
+      "scale_radius": 1.062376077451415,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82912841062837,
+      "lon": -73.92249033496171,
+      "rotation": 25.7,
+      "scale": 1.1795593951072747,
+      "scale_height": 1.2331845923208504,
+      "scale_radius": 1.125934197893699,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.8282129846713,
+      "lon": -73.92268772707465,
+      "rotation": 345.7,
+      "scale": 1.0604371634399246,
+      "scale_height": 1.3400350878382215,
+      "scale_radius": 0.7808392390416277,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.828231354422954,
+      "lon": -73.92274226963218,
+      "rotation": 198.6,
+      "scale": 0.9383355355127116,
+      "scale_height": 1.0545666378788132,
+      "scale_radius": 0.8221044331466101,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.8282497241746,
+      "lon": -73.92279940945434,
+      "rotation": 145.9,
+      "scale": 0.9341051079324315,
+      "scale_height": 0.9925460066994622,
+      "scale_radius": 0.8756642091654008,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82826503230097,
+      "lon": -73.92285395201186,
+      "rotation": 23.7,
+      "scale": 1.227715321958799,
+      "scale_height": 1.204882156888708,
+      "scale_radius": 1.25054848702889,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82809664291088,
+      "lon": -73.92262798998784,
+      "rotation": 240.4,
+      "scale": 0.9533954780635858,
+      "scale_height": 0.7304952698074012,
+      "scale_radius": 1.1762956863197704,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.828047656906485,
+      "lon": -73.92265655989893,
+      "rotation": 26.0,
+      "scale": 1.1158326716075775,
+      "scale_height": 1.2710185799069063,
+      "scale_radius": 0.9606467633082487,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82800173252737,
+      "lon": -73.92268253254537,
+      "rotation": 52.0,
+      "scale": 0.9473455011586176,
+      "scale_height": 0.9544010612526204,
+      "scale_radius": 0.9402899410646148,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.827952746522975,
+      "lon": -73.92271369972109,
+      "rotation": 288.3,
+      "scale": 0.9381781318601914,
+      "scale_height": 0.7498203707250737,
+      "scale_radius": 1.126535892995309,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82789763726804,
+      "lon": -73.92273967236753,
+      "rotation": 269.2,
+      "scale": 1.116560096074973,
+      "scale_height": 0.9715289935886924,
+      "scale_radius": 1.261591198561254,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82784865126364,
+      "lon": -73.92276824227862,
+      "rotation": 215.7,
+      "scale": 0.9686872797912557,
+      "scale_height": 0.9576797253742997,
+      "scale_radius": 0.9796948342082117,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82779660363398,
+      "lon": -73.9227968121897,
+      "rotation": 242.6,
+      "scale": 1.090280696700082,
+      "scale_height": 1.1988190910765217,
+      "scale_radius": 0.981742302323642,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82821604629658,
+      "lon": -73.922991607038,
+      "rotation": 207.0,
+      "scale": 1.2374574298433538,
+      "scale_height": 1.2121553593161565,
+      "scale_radius": 1.2627595003705512,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82816706029219,
+      "lon": -73.9230149824198,
+      "rotation": 14.6,
+      "scale": 1.0428428163766577,
+      "scale_height": 0.9669770134336266,
+      "scale_radius": 1.1187086193196887,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82812113591307,
+      "lon": -73.92304355233088,
+      "rotation": 145.6,
+      "scale": 0.9323020832437594,
+      "scale_height": 1.1116502494259448,
+      "scale_radius": 0.7529539170615741,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82806908828341,
+      "lon": -73.92307212224196,
+      "rotation": 246.7,
+      "scale": 1.0,
+      "type_name": "shrub"
+    },
+    {
+      "lat": 40.82801397902847,
+      "lon": -73.9231032894177,
+      "rotation": 109.6,
+      "scale": 1.0,
+      "type_name": "shrub"
+    },
+    {
+      "lat": 40.827964993024075,
+      "lon": -73.92313445659342,
+      "rotation": 260.0,
+      "scale": 1.0,
+      "type_name": "shrub"
+    },
+    {
+      "lat": 40.82791600701968,
+      "lon": -73.92315783197522,
+      "rotation": 299.1,
+      "scale": 1.0908850033387756,
+      "scale_height": 0.996235771484139,
+      "scale_radius": 1.185534235193412,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.8276863851241,
+      "lon": -73.92298121797943,
+      "rotation": 100.3,
+      "scale": 1.1509125883755789,
+      "scale_height": 1.137843250638512,
+      "scale_radius": 1.1639819261126456,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.827701693250475,
+      "lon": -73.92303056600765,
+      "rotation": 358.6,
+      "scale": 1.0398371182485118,
+      "scale_height": 1.1350826181378597,
+      "scale_radius": 0.9445916183591638,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.8277231246274,
+      "lon": -73.92308770582983,
+      "rotation": 27.5,
+      "scale": 1.0036905607534532,
+      "scale_height": 1.0244112958814213,
+      "scale_radius": 0.9829698256254853,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    },
+    {
+      "lat": 40.82773843275377,
+      "lon": -73.92314224838735,
+      "rotation": 161.6,
+      "scale": 0.956816739099811,
+      "scale_height": 0.903564359993619,
+      "scale_radius": 1.010069118206003,
+      "type_name": "shrub",
+      "type_name_original": "shrub"
+    }
+  ]
+}

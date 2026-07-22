@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "greenscapes"
+version = "1.0.0"
+description = "GreenScapes: optimized vegetation configurations in cities (SIGGRAPH Asia 2026) - Python pipeline, acoustics, and analysis"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Patryk Bartkowiak" },
+    { name = "Marcin Marlewski" },
+    { name = "Paweł Wójcik" },
+    { name = "Jae Joong Lee" },
+    { name = "Dominik L. Michels" },
+    { name = "Bedrich Benes" },
+    { name = "Sören Pirk" },
+    { name = "Wojciech Palubicki" },
+]
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai>=1.0",
+    "numpy>=1.26",
+    "pillow>=10",
+    "python-dotenv>=1.0",
+    "pyyaml>=6",
+    "shapely>=2.0",
+    "matplotlib>=3.8",
+    "opencv-python-headless>=4.9",
+    "scipy>=1.11",
+]
+
+[project.optional-dependencies]
+# GPU acoustic solver (CUDA 12.x) and asset descriptor preprocessing.
+# The [ctk] extra bundles the CUDA headers CuPy needs to JIT kernels, so the
+# solver works on machines that have only the NVIDIA driver installed (no CUDA
+# Toolkit). If you already have a CUDA Toolkit, plain `cupy-cuda12x` plus
+# CUDA_PATH works too; without either, the solver falls back to NumPy.
+acoustics = [
+    "cupy-cuda12x[ctk]>=13",
+    # open3d publishes no wheels beyond CPython 3.12; it is only needed to
+    # regenerate per-asset descriptors (data/species/species.json ships
+    # precomputed ones), so skip it rather than fail the whole extra.
+    "open3d>=0.18; python_version < '3.13'",
+]
+dev = ["pytest>=8"]
+
+[project.scripts]
+greenscapes-pipeline = "greenscapes.pipeline.cli:main"
+greenscapes-acoustics = "greenscapes.acoustics.simulate:main"
+greenscapes-style-metrics = "greenscapes.analysis.style_metrics:main"
+
+[tool.setuptools.packages.find]
+include = ["greenscapes*"]
+
+[tool.pytest.ini_options]
+markers = [
+    "engine: end-to-end tests that launch the built engine binary (auto-skipped when the engine or assets are missing; deselect with -m 'not engine')",
+]

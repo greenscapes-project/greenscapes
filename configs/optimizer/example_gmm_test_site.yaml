@@ -1,0 +1,55 @@
+# Fast GMM species-substitution demo on the small built-in test site
+# (10 plants, all three classes). Same mechanism as example_gmm but small
+# enough for automated tests and quick reviewer runs (~15-60 s): the
+# integration test suite (python/tests/test_engine_integration.py) runs this
+# config and asserts that substitution assigns species and the objective
+# improves.
+#
+#   greenscapes-engine optimize-inside --plants data/plants/test-site-plants.json \
+#       --parcel data/parcels/test-site.json --garden-size 100 \
+#       --config configs/optimizer/example_gmm_test_site.yaml
+#
+# Note the explicit garden size (100): the test site uses local metric
+# coordinates, so the size cannot be derived from lat/lon bounds.
+
+output_dir: outputs/example_gmm_test_site
+
+views_max: 0
+views_vectors_json: ""
+
+target_svf: 0.5
+target_fit: 0.0
+target_shadow: 2.0
+target_biomass: 3000
+svf_weight: 0.0
+fit_weight: 0.0
+shadow_weight: 1.0
+biomass_weight: 1.0
+
+# Attribute-space GMM species substitution (paper Sec. "CMA-ES Refinement").
+species_db: data/species/species.json
+species_substitution: gmm
+gmm_mahalanobis_threshold: 3.0
+
+max_iters: 2
+sigma0: 0.2
+seed: 0
+asset_switch_hysteresis: 0.1
+scale_uniform: false
+scale_radius_min_mult: 0.3
+scale_radius_max_mult: 2.0
+scale_radius_min_abs: 0.2
+scale_radius_max_abs: 3.0
+scale_height_min_mult: 0.3
+scale_height_max_mult: 2.0
+scale_height_min_abs: 0.2
+scale_height_max_abs: 4.0
+reg: 0.001
+
+warmup_frames: 60
+settle_frames: 10
+# Keep step images on: per-generation step_NNNNN artifacts — including the
+# aggregated_metrics.json carrying the per-step `species_assignments` log that
+# `greenscapes.analysis.cmaes_walk` visualizes — are only written when this
+# is enabled.
+save_step_images: true

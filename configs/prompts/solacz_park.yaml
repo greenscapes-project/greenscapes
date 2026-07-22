@@ -1,0 +1,38 @@
+type: park
+max_plants: 5000
+arrangement_rules: |
+  This is the Sołacz district of Poznań - a mixed urban zone with a central
+  park/forest, residential streets, private gardens, a lake, and buildings.
+  The district has historically been HEAVILY vegetated - think mature tree
+  canopy along every street and packed forest in the park. Your job is to
+  pack this district with as many individual plants as physically fit.
+
+  DENSITY DIRECTIVE (read this twice): every grass zone must be crowded with
+  vegetation. If you can fit another plant without overlapping a building or
+  water, PLACE IT. Err aggressively on the side of MORE plants. Past
+  generations have been far too sparse. A typical result should contain
+  several thousand individual canopies visible on the district.
+
+  ZONE MAP (the input image is color-coded by terrain type):
+  - DARK GRASS GREEN (muted forest green): park/forest - PACKED FOREST.
+    Fill with a dense carpet of bigtree and smalltree canopies touching or
+    overlapping, interspersed with shrub drifts at the edges. Almost no bare
+    grass should remain visible; aim for >80% canopy coverage.
+  - LIGHTER GRASS GREEN: residential plot (streets, yards, front lawns) -
+    MATURE TREE-LINED STREETS. Place a continuous row of street trees
+    (bigtree + smalltree) along every street edge, plus yard trees and
+    shrubs in every lawn. This zone should feel like a mature 1920s garden
+    suburb - lots of green.
+  - LIGHTEST GRASS GREEN / LIME-TINTED: private gardens - DENSE SHRUB BEDS.
+    Cluster many small shrubs throughout; no trees, but shrubs should cover
+    most of the garden.
+  - BROWN-GRAY (buildings): DO NOT place any plants. Preserve exactly.
+  - BLUE (water / lake): DO NOT place any plants. Preserve exactly.
+  - PURE WHITE (outside the district boundary): OUT OF SCOPE. Leave every
+    white pixel exactly as it is - do not add plants, do not repaint, do not
+    extend the district into it. White means "not my image".
+
+  Naturalistic arrangement: cluster larger trees in the park to form groves;
+  dense continuous canopy along every residential street; no bare expanses
+  of grass - if you see open grass, fill it. Plants may touch or overlap
+  freely.

@@ -1,0 +1,81 @@
+{
+    "plants": [
+        {
+            "type_name": "smalltree",
+            "lon": -73.869513695643491,
+            "lat": 40.829340098581696,
+            "scale": 1.0,
+            "rotation": 0.15
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.869441160873862,
+            "lat": 40.829345918613257,
+            "scale": 1.0,
+            "rotation": 0
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.869381565072800,
+            "lat": 40.829357655503564,
+            "scale": 1.0,
+            "rotation": 0.25
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.869311616521813,
+            "lat": 40.829365445796583,
+            "scale": 1.0,
+            "rotation": 0.74
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.869244258069472,
+            "lat": 40.829373238987614,
+            "scale": 1.0,
+            "rotation": 0.31
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.869171715501210,
+            "lat": 40.829382993660900,
+            "scale": 1.0,
+            "rotation": 0.18
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.869117307593285,
+            "lat": 40.829390801487328,
+            "scale": 1.0,
+            "rotation": 0.67
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.869057719440534,
+            "lat": 40.829398603398950,
+            "scale": 1.0,
+            "rotation": 0.55
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.868995545032178,
+            "lat": 40.829404434928158,
+            "scale": 1.0,
+            "rotation": 0.52
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.868928186503325,
+            "lat": 40.829412227934483,
+            "scale": 1.0,
+            "rotation": 0.93
+        },
+        {
+            "type_name": "smalltree",
+            "lon": -73.868863414196952,
+            "lat": 40.829421991256112,
+            "scale": 1.0,
+            "rotation": 0.1
+        }
+    ]
+}

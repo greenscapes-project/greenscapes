@@ -1,0 +1,74 @@
+{
+  "plants": [
+    {
+      "type_name": "bigtree",
+      "lat": 28.0,
+      "lon": 12.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type_name": "smalltree",
+      "lat": 28.0,
+      "lon": 23.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type_name": "bigtree",
+      "lat": 28.0,
+      "lon": 34.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type_name": "smalltree",
+      "lat": 28.0,
+      "lon": 45.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type_name": "bigtree",
+      "lat": 28.0,
+      "lon": 56.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type_name": "smalltree",
+      "lat": 28.0,
+      "lon": 67.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type_name": "shrub",
+      "lat": 20.0,
+      "lon": 18.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type_name": "shrub",
+      "lat": 20.0,
+      "lon": 32.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type_name": "shrub",
+      "lat": 20.0,
+      "lon": 46.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    },
+    {
+      "type_name": "shrub",
+      "lat": 20.0,
+      "lon": 60.0,
+      "scale": 1.0,
+      "rotation": 0.0
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "description": "GreenScapes species attribute database. Each entry defines the attribute vector z = [a, b, c, k_shade, k_bio, k_ac] (paper Eq. 1), the diagonal Gaussian kernel used for GMM-based species substitution (paper Sec. 'CMA-ES Refinement'), and the acoustic descriptors from single-bounce Monte Carlo ray casting (supplementary Sec. 'Acoustic-Exposure Details').",
+  "species": [
+    {
+      "name": "PlatanusXAcerifolia",
+      "model": "bigtree",
+      "class": "bigtree",
+      "mat_id": 1,
+      "attributes": {
+        "a": 7.4327,
+        "b": 6.2425,
+        "c": 20.0407,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.3008
+      },
+      "sigma": {
+        "a": 1.4865,
+        "b": 1.2485,
+        "c": 4.0081,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.823701,
+        "d_n": 0.88932,
+        "alpha": 0.300781,
+        "mu_avg": [
+          0.102932,
+          0.915294,
+          -0.031675
+        ]
+      }
+    },
+    {
+      "name": "AcerPlatanoides",
+      "model": "smalltree",
+      "class": "smalltree",
+      "mat_id": 2,
+      "attributes": {
+        "a": 1.2899,
+        "b": 1.2675,
+        "c": 3.9999,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2458
+      },
+      "sigma": {
+        "a": 0.258,
+        "b": 0.2535,
+        "c": 0.8,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.617216,
+        "d_n": 0.667826,
+        "alpha": 0.245782,
+        "mu_avg": [
+          0.206194,
+          0.885245,
+          -0.113528
+        ]
+      }
+    },
+    {
+      "name": "CornusAlba",
+      "model": "shrub",
+      "class": "shrub",
+      "mat_id": 3,
+      "attributes": {
+        "a": 1.1576,
+        "b": 1.1781,
+        "c": 1.7141,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2638
+      },
+      "sigma": {
+        "a": 0.2315,
+        "b": 0.2356,
+        "c": 0.3428,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.692368,
+        "d_n": 0.768804,
+        "alpha": 0.26383,
+        "mu_avg": [
+          0.11357,
+          0.941612,
+          -0.101323
+        ]
+      }
+    },
+    {
+      "name": "AcerFreemani",
+      "model": "smalltree_1",
+      "class": "smalltree",
+      "mat_id": 11,
+      "attributes": {
+        "a": 1.2899,
+        "b": 1.2675,
+        "c": 3.9999,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2626
+      },
+      "sigma": {
+        "a": 0.258,
+        "b": 0.2535,
+        "c": 0.8,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.677449,
+        "d_n": 0.730269,
+        "alpha": 0.262562,
+        "mu_avg": [
+          0.31074,
+          0.867285,
+          -0.113309
+        ]
+      }
+    },
+    {
+      "name": "PlatanusXAcerifolia_juv",
+      "model": "smalltree_5",
+      "class": "smalltree",
+      "mat_id": 15,
+      "attributes": {
+        "a": 3.122,
+        "b": 2.3825,
+        "c": 6.9856,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2911
+      },
+      "sigma": {
+        "a": 0.6244,
+        "b": 0.4765,
+        "c": 1.3971,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.785256,
+        "d_n": 0.842849,
+        "alpha": 0.291133,
+        "mu_avg": [
+          -0.067611,
+          0.950454,
+          -0.085311
+        ]
+      }
+    },
+    {
+      "name": "AcerCampestre",
+      "model": "smalltree_10",
+      "class": "smalltree",
+      "mat_id": 110,
+      "attributes": {
+        "a": 4.189,
+        "b": 4.9283,
+        "c": 11.4446,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.3386
+      },
+      "sigma": {
+        "a": 0.8378,
+        "b": 0.9857,
+        "c": 2.2889,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.957663,
+        "d_n": 0.957813,
+        "alpha": 0.338632,
+        "mu_avg": [
+          -0.027729,
+          -0.040126,
+          -0.536193
+        ]
+      }
+    },
+    {
+      "name": "AcerCampestre_2",
+      "model": "smalltree_12",
+      "class": "smalltree",
+      "mat_id": 112,
+      "attributes": {
+        "a": 4.189,
+        "b": 4.9283,
+        "c": 11.4446,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.3355
+      },
+      "sigma": {
+        "a": 0.8378,
+        "b": 0.9857,
+        "c": 2.2889,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.946012,
+        "d_n": 0.957875,
+        "alpha": 0.33547,
+        "mu_avg": [
+          0.221983,
+          -0.33857,
+          -0.426994
+        ]
+      }
+    },
+    {
+      "name": "AcerMonspessulanum",
+      "model": "smalltree_13",
+      "class": "smalltree",
+      "mat_id": 113,
+      "attributes": {
+        "a": 1.8909,
+        "b": 2.0004,
+        "c": 5.4629,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2438
+      },
+      "sigma": {
+        "a": 0.3782,
+        "b": 0.4001,
+        "c": 1.0926,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.61262,
+        "d_n": 0.677529,
+        "alpha": 0.243847,
+        "mu_avg": [
+          0.039438,
+          0.969014,
+          -0.146619
+        ]
+      }
+    },
+    {
+      "name": "AcerMonspessulanum_2",
+      "model": "smalltree_14",
+      "class": "smalltree",
+      "mat_id": 114,
+      "attributes": {
+        "a": 1.8909,
+        "b": 2.0004,
+        "c": 5.4629,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2382
+      },
+      "sigma": {
+        "a": 0.3782,
+        "b": 0.4001,
+        "c": 1.0926,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.589054,
+        "d_n": 0.655676,
+        "alpha": 0.238203,
+        "mu_avg": [
+          0.241089,
+          0.910074,
+          -0.118965
+        ]
+      }
+    },
+    {
+      "name": "AcerOpalus",
+      "model": "smalltree_17",
+      "class": "smalltree",
+      "mat_id": 117,
+      "attributes": {
+        "a": 1.2899,
+        "b": 1.2675,
+        "c": 3.9999,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.261
+      },
+      "sigma": {
+        "a": 0.258,
+        "b": 0.2535,
+        "c": 0.8,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.666401,
+        "d_n": 0.689084,
+        "alpha": 0.261027,
+        "mu_avg": [
+          0.389052,
+          0.821251,
+          -0.118442
+        ]
+      }
+    },
+    {
+      "name": "AcerOpalus_2",
+      "model": "smalltree_18",
+      "class": "smalltree",
+      "mat_id": 118,
+      "attributes": {
+        "a": 1.2899,
+        "b": 1.2675,
+        "c": 3.9999,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2589
+      },
+      "sigma": {
+        "a": 0.258,
+        "b": 0.2535,
+        "c": 0.8,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.659261,
+        "d_n": 0.666683,
+        "alpha": 0.258859,
+        "mu_avg": [
+          0.457839,
+          0.766126,
+          -0.100769
+        ]
+      }
+    },
+    {
+      "name": "AcerOpalus_3",
+      "model": "smalltree_19",
+      "class": "smalltree",
+      "mat_id": 119,
+      "attributes": {
+        "a": 1.2899,
+        "b": 1.2675,
+        "c": 3.9999,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2665
+      },
+      "sigma": {
+        "a": 0.258,
+        "b": 0.2535,
+        "c": 0.8,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.68637,
+        "d_n": 0.698371,
+        "alpha": 0.266536,
+        "mu_avg": [
+          0.499486,
+          0.717606,
+          -0.101191
+        ]
+      }
+    },
+    {
+      "name": "AcerOpalus_4",
+      "model": "smalltree_20",
+      "class": "smalltree",
+      "mat_id": 120,
+      "attributes": {
+        "a": 1.2899,
+        "b": 1.2675,
+        "c": 3.9999,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2492
+      },
+      "sigma": {
+        "a": 0.258,
+        "b": 0.2535,
+        "c": 0.8,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.626559,
+        "d_n": 0.655969,
+        "alpha": 0.249219,
+        "mu_avg": [
+          0.414285,
+          0.802373,
+          -0.120029
+        ]
+      }
+    },
+    {
+      "name": "AcerCappadocicum",
+      "model": "smalltree_21",
+      "class": "smalltree",
+      "mat_id": 121,
+      "attributes": {
+        "a": 1.2899,
+        "b": 1.2675,
+        "c": 3.9999,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.34
+      },
+      "sigma": {
+        "a": 0.258,
+        "b": 0.2535,
+        "c": 0.8,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.95962,
+        "d_n": 0.959797,
+        "alpha": 0.34001,
+        "mu_avg": [
+          -0.122475,
+          0.015015,
+          0.130532
+        ]
+      }
+    },
+    {
+      "name": "QuercusPubescens",
+      "model": "smalltree_23",
+      "class": "smalltree",
+      "mat_id": 123,
+      "attributes": {
+        "a": 2.9152,
+        "b": 3.4755,
+        "c": 6.9865,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.3299
+      },
+      "sigma": {
+        "a": 0.583,
+        "b": 0.6951,
+        "c": 1.3973,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.921043,
+        "d_n": 0.912112,
+        "alpha": 0.329925,
+        "mu_avg": [
+          -0.107173,
+          -0.824203,
+          0.173003
+        ]
+      }
+    },
+    {
+      "name": "ThujaPlicata",
+      "model": "smalltree_24",
+      "class": "smalltree",
+      "mat_id": 124,
+      "attributes": {
+        "a": 1.8905,
+        "b": 1.9291,
+        "c": 5.881,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2446
+      },
+      "sigma": {
+        "a": 0.3781,
+        "b": 0.3858,
+        "c": 1.1762,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.612541,
+        "d_n": 0.679902,
+        "alpha": 0.244631,
+        "mu_avg": [
+          0.051323,
+          0.942935,
+          -0.116476
+        ]
+      }
+    },
+    {
+      "name": "QuercusRobur",
+      "model": "smalltree_25",
+      "class": "smalltree",
+      "mat_id": 125,
+      "attributes": {
+        "a": 3.4731,
+        "b": 3.4923,
+        "c": 5.8221,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.2565
+      },
+      "sigma": {
+        "a": 0.6946,
+        "b": 0.6985,
+        "c": 1.1644,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.640512,
+        "d_n": 0.689392,
+        "alpha": 0.256548,
+        "mu_avg": [
+          0.195385,
+          0.884148,
+          -0.133644
+        ]
+      }
+    },
+    {
+      "name": "AbiesNordmanniana",
+      "model": "smalltree_26",
+      "class": "smalltree",
+      "mat_id": 126,
+      "attributes": {
+        "a": 5.4614,
+        "b": 5.5586,
+        "c": 11.1702,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.3329
+      },
+      "sigma": {
+        "a": 1.0923,
+        "b": 1.1117,
+        "c": 2.234,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.932705,
+        "d_n": 0.938197,
+        "alpha": 0.332891,
+        "mu_avg": [
+          -0.476494,
+          -0.084876,
+          0.030938
+        ]
+      }
+    },
+    {
+      "name": "PinusPinaster",
+      "model": "smalltree_27",
+      "class": "smalltree",
+      "mat_id": 127,
+      "attributes": {
+        "a": 6.3714,
+        "b": 6.265,
+        "c": 7.547,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.283
+      },
+      "sigma": {
+        "a": 1.2743,
+        "b": 1.253,
+        "c": 1.5094,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.770546,
+        "d_n": 0.819637,
+        "alpha": 0.282992,
+        "mu_avg": [
+          -0.199094,
+          -0.917991,
+          0.064459
+        ]
+      }
+    },
+    {
+      "name": "PinusHalepensis",
+      "model": "smalltree_28",
+      "class": "smalltree",
+      "mat_id": 128,
+      "attributes": {
+        "a": 2.8717,
+        "b": 3.0914,
+        "c": 6.468,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.3137
+      },
+      "sigma": {
+        "a": 0.5743,
+        "b": 0.6183,
+        "c": 1.2936,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.867468,
+        "d_n": 0.817247,
+        "alpha": 0.313693,
+        "mu_avg": [
+          -0.605114,
+          -0.042255,
+          -0.071641
+        ]
+      }
+    },
+    {
+      "name": "LarixDecidua",
+      "model": "smalltree_29",
+      "class": "smalltree",
+      "mat_id": 129,
+      "attributes": {
+        "a": 2.9152,
+        "b": 3.4755,
+        "c": 6.9865,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.3261
+      },
+      "sigma": {
+        "a": 0.583,
+        "b": 0.6951,
+        "c": 1.3973,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.910946,
+        "d_n": 0.935791,
+        "alpha": 0.326111,
+        "mu_avg": [
+          -0.727473,
+          -0.239321,
+          0.072243
+        ]
+      }
+    },
+    {
+      "name": "JuniperusCommunis",
+      "model": "smalltree_30",
+      "class": "smalltree",
+      "mat_id": 130,
+      "attributes": {
+        "a": 0.1974,
+        "b": 0.1982,
+        "c": 0.9705,
+        "k_shade": 1.0,
+        "k_bio": 1.0,
+        "k_ac": 0.3313
+      },
+      "sigma": {
+        "a": 0.05,
+        "b": 0.05,
+        "c": 0.1941,
+        "k_shade": 0.15,
+        "k_bio": 0.15,
+        "k_ac": 0.05
+      },
+      "weight": 1.0,
+      "acoustics": {
+        "s_rand": 0.930788,
+        "d_n": 0.928792,
+        "alpha": 0.331341,
+        "mu_avg": [
+          0.59415,
+          -0.36558,
+          0.36513
+        ]
+      }
+    }
+  ]
+}

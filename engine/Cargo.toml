@@ -1,0 +1,58 @@
+[package]
+name = "greenscapes-engine"
+version = "1.0.0"
+edition = "2021"
+description = "3D scene assembly, rendering, functional metrics, and CMA-ES refinement for GreenScapes"
+license = "MIT"
+repository = "https://github.com/greenscapes-project/greenscapes"
+
+[[bin]]
+name = "greenscapes-engine"
+path = "src/main.rs"
+
+[dependencies]
+# Audio and gamepad features are disabled: they are unused and pull in
+# system libraries (ALSA, udev) that complicate builds on Linux.
+bevy = { version = "0.16", default-features = false, features = [
+    "animation",
+    "bevy_asset",
+    "bevy_color",
+    "bevy_core_pipeline",
+    "bevy_dev_tools",
+    "bevy_gizmos",
+    "bevy_gltf",
+    "bevy_log",
+    "bevy_pbr",
+    "bevy_render",
+    "bevy_scene",
+    "bevy_state",
+    "bevy_text",
+    "bevy_ui",
+    "bevy_window",
+    "bevy_winit",
+    "default_font",
+    "hdr",
+    "jpeg",
+    "ktx2",
+    "multi_threaded",
+    "png",
+    "smaa_luts",
+    "tonemapping_luts",
+    "x11",
+    "zstd",
+] }
+bevy_obj = "0.16"
+bevy_panorbit_camera = "0.28.0"
+noisy_bevy = "0.10.0"
+earcutr = "0.5"
+rand = "0.9.1"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+serde_yaml = "0.9"
+itertools = "0.14.0"
+image = "0.25"
+tracing = "0.1"
+geo = "0.32.0"
+noise = "0.9"
+bytemuck = "1.14"
+meshopt = "0.6"
