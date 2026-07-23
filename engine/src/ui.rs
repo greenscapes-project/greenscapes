@@ -549,16 +549,11 @@ pub(crate) fn color_sliders_system(
         Single<&mut Text, With<ColVarValue>>,
     )>,
 
-    grass_mega_mesh_query: Query<Entity, With<GrassMegaMesh>>,
-    mut meshes: ResMut<Assets<Mesh>>,
     mut standard_materials: ResMut<Assets<StandardMaterial>>,
     leaf_materials: ResMut<Assets<LeafMaterial>>,
     asset_server: Res<AssetServer>,
 
     mut plant_colors: ResMut<PlantColors>,
-    res_args: Res<ResArgs>,
-
-    res_parcel_buildings_paths_plants: Res<ResParcelBuildingsPathsPlants>,
 
     camera_query: Query<&Transform, With<Camera3d>>,
     mesh_material_not_assigned_query: Query<(Entity, &Name, &MeshMaterial3d<StandardMaterial>, &GlobalTransform, &Mesh3d), Without<NewMeshMaterialAssigned>>,
@@ -578,28 +573,8 @@ pub(crate) fn color_sliders_system(
 
                 plant_colors.grass_t = relative_cursor_position.x;
                 plant_colors.grass_color = grass_colormap(relative_cursor_position.x);
-                
-                slider_background.0 = plant_colors.grass_color;
 
-                for entity in grass_mega_mesh_query.iter() {
-                    commands.entity(entity).despawn();
-                }
-                
-                if (res_args.arg_what_to_do == "visualize"
-                    || res_args.arg_what_to_do == "visualize-save"
-                    || res_args.arg_what_to_do == "visualize-save-voxels")
-                    && res_args.arg_spawn_grass
-                {
-                    spawn_grass_mega_mesh(
-                        &mut commands,
-                        &mut meshes,
-                        &mut standard_materials,
-                        asset_server,
-                        plant_colors,
-                        &res_args,
-                        &res_parcel_buildings_paths_plants,
-                    );
-                }
+                slider_background.0 = plant_colors.grass_color;
 
                 return;
             }

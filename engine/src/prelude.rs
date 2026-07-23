@@ -22,7 +22,6 @@ pub(crate) use bevy::input::keyboard::{KeyCode, KeyboardInput};
 pub(crate) use bevy::input::ButtonState;
 
 pub(crate) use bevy_panorbit_camera::*;
-pub(crate) use noisy_bevy;
 pub(crate) use earcutr::earcut;
 pub(crate) use geo::*;
 pub(crate) use noise::{NoiseFn, Perlin};
@@ -53,7 +52,6 @@ pub(crate) use crate::optimizer::runner::*;
 pub(crate) use crate::output::*;
 pub(crate) use crate::plants::*;
 pub(crate) use crate::scene::cameras::*;
-pub(crate) use crate::scene::grass::*;
 pub(crate) use crate::scene::setup::*;
 pub(crate) use crate::screenshots::*;
 pub(crate) use crate::species::*;

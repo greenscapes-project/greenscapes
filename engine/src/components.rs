@@ -13,9 +13,6 @@ pub(crate) struct NewMeshMaterialAssigned;
 pub(crate) struct CompPlant;
 
 #[derive(Component)]
-pub(crate) struct GrassMegaMesh;
-
-#[derive(Component)]
 pub(crate) struct VoxelsMegaMesh;
 
 #[derive(Component)]
@@ -217,7 +214,6 @@ pub(crate) struct ResArgs {
     pub(crate) arg_parcel_json: String,
     pub(crate) arg_output_path: String,
     pub(crate) arg_hud_text: String,
-    pub(crate) arg_spawn_grass: bool,
     pub(crate) arg_garden_w_and_h: i32,
     pub(crate) arg_voxel_shadow_metric_column_count: i32,
     pub(crate) arg_voxel_shadow_metric_column_radius: i32,

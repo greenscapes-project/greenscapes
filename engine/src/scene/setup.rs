@@ -15,7 +15,6 @@ fn sidecar_path(parcel_path: &str, suffix: &str) -> String {
 /// Extra resources bundled to stay within Bevy's system-parameter limit.
 #[derive(SystemParam)]
 pub(crate) struct SetupExtras<'w> {
-    pub(crate) grass_mesh_and_material_handle: Res<'w, GrassMeshAndMaterialHandle>,
     pub(crate) species_db: Option<Res<'w, SpeciesDb>>,
 }
 
@@ -39,7 +38,7 @@ pub(crate) fn setup(
     extras: SetupExtras,
 ) {
     // Unpacked here to stay within Bevy's 16-system-parameter limit.
-    let SetupExtras { grass_mesh_and_material_handle: _, species_db } = extras;
+    let SetupExtras { species_db } = extras;
     // hud
     if res_args.arg_what_to_do == "visualize"
         || res_args.arg_what_to_do == "visualize-depth"
@@ -2815,21 +2814,4 @@ pub(crate) fn setup(
         ));
     }
 
-    // spawn grass
-
-    if (res_args.arg_what_to_do == "visualize"
-        || res_args.arg_what_to_do == "visualize-save"
-        || res_args.arg_what_to_do == "visualize-save-voxels")
-        && res_args.arg_spawn_grass
-    {
-        spawn_grass_mega_mesh(
-            &mut commands,
-            &mut meshes,
-            &mut standard_materials,
-            asset_server,
-            plant_colors,
-            &res_args.into(),
-            &res_parcel_buildings_paths_plants.into(),
-        );
-    }
 }

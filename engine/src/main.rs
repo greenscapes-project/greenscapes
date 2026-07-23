@@ -56,7 +56,6 @@ mod output;
 mod plants;
 mod scene {
     pub(crate) mod cameras;
-    pub(crate) mod grass;
     pub(crate) mod setup;
 }
 mod screenshots;
@@ -111,7 +110,6 @@ fn main() {
              \x20 --output <path>         output image path (required by the *save* modes)\n\
              \x20 --config <yaml>         optimizer/metric configuration (required by optimize-inside)\n\
              \x20 --hud <text>            overlay text drawn in the window corner\n\
-             \x20 --grass                 spawn decorative grass blades\n\
              \x20 --garden-size <meters>  world size; omit to derive it from the parcel's lat/lon\n\
              \x20                         bounds (sites in local metric coordinates need an explicit\n\
              \x20                         value, e.g. --garden-size 100 for the bundled test site)\n\
@@ -140,7 +138,6 @@ fn main() {
     let mut arg_parcel_json = String::new();
     let mut arg_output_path = String::new();
     let mut arg_hud_text = String::new();
-    let mut arg_spawn_grass = false;
     let mut arg_garden_w_and_h: i32 = -1;
     let mut arg_voxel_shadow_metric_column_count: i32 = 2;
     let mut arg_voxel_shadow_metric_column_radius: i32 = 5;
@@ -164,7 +161,6 @@ fn main() {
             "--parcel" => arg_parcel_json = value("--parcel"),
             "--output" => arg_output_path = value("--output"),
             "--hud" => arg_hud_text = value("--hud"),
-            "--grass" => arg_spawn_grass = true,
             "--garden-size" => arg_garden_w_and_h = int_value("--garden-size", value("--garden-size")),
             "--shadow-columns" => {
                 arg_voxel_shadow_metric_column_count = int_value("--shadow-columns", value("--shadow-columns"))
@@ -226,7 +222,6 @@ fn main() {
             arg_parcel_json: arg_parcel_json.clone(),
             arg_output_path: arg_output_path.clone(),
             arg_hud_text: arg_hud_text.clone(),
-            arg_spawn_grass: arg_spawn_grass.clone(),
             arg_garden_w_and_h: arg_garden_w_and_h.clone(),
             arg_voxel_shadow_metric_column_count: arg_voxel_shadow_metric_column_count.clone(),
             arg_voxel_shadow_metric_column_radius: arg_voxel_shadow_metric_column_radius.clone(),
@@ -328,8 +323,7 @@ fn main() {
         //     conifer_color: conifer_colormap(0.6),
         //     col_var_t: 0.0,
         // })
-        .add_systems(Startup, setup_grass_assets)
-        .add_systems(Startup, setup.after(setup_grass_assets))
+        .add_systems(Startup, setup)
         .add_systems(Update, camera_system)
         .add_systems(Update, rotate_camera)
         .add_systems(Update, control_light)
@@ -386,7 +380,7 @@ fn main() {
                 points: vec!(),
                 current_index: 0,
                 segment_start_time: 0.0,
-                segment_seconds: 500.0,
+                segment_seconds: 50.0,
                 active: false,
             })
             .add_systems(Startup, setup_color_sliders_ui)

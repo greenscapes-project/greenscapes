@@ -95,8 +95,7 @@ python -m greenscapes.pipeline \
 # 4. Explore it interactively
 ./engine/target/release/greenscapes-engine visualize \
     --plants outputs/french-jk/5_transformed_vegetation.json \
-    --parcel data/parcels/joyce-kilmer-park-parcel-1m.json \
-    --grass
+    --parcel data/parcels/joyce-kilmer-park-parcel-1m.json
 ```
 
 No Gemini key? Every engine step also runs on the bundled layouts, e.g.
@@ -119,8 +118,7 @@ path — `V` spawn the voxel overlay (`visualize-voxels` mode only).
 ```bash
 ./engine/target/release/greenscapes-engine visualize \
     --plants data/plants/joyce-kilmer-vlm-prior.json \
-    --parcel data/parcels/joyce-kilmer-park-parcel-1m.json \
-    --grass
+    --parcel data/parcels/joyce-kilmer-park-parcel-1m.json
 ```
 
 **`visualize-depth`** — depth-buffer view:

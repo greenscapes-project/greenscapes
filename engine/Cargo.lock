@@ -2519,7 +2519,6 @@ dependencies = [
  "itertools 0.14.0",
  "meshopt",
  "noise",
- "noisy_bevy",
  "rand 0.9.5",
  "serde",
  "serde_json",
@@ -3202,15 +3201,6 @@ dependencies = [
  "num-traits",
  "rand 0.8.7",
  "rand_xorshift",
-]
-
-[[package]]
-name = "noisy_bevy"
-version = "0.10.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6091c1edbdaeb288e4108f56310c0b3fe597133a0f5be9f39fc54a3940834271"
-dependencies = [
- "bevy",
 ]
 
 [[package]]
