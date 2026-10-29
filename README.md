@@ -1,7 +1,7 @@
-# GreenScapes: Optimized Vegetation Configurations in Cities
+# Greenscapes: Optimized Vegetation Configurations in Cities
 
 Official implementation of the SIGGRAPH Asia 2026 paper
-**"GreenScapes: Optimized Vegetation Configurations in Cities"**
+**"Greenscapes: Optimized Vegetation Configurations in Cities"**
 by Patryk Bartkowiak, Marcin Marlewski, Paweł Wójcik, Jae Joong Lee,
 Dominik L. Michels, Bedrich Benes, Sören Pirk, and Wojciech Palubicki.
 
@@ -9,7 +9,7 @@ Dominik L. Michels, Bedrich Benes, Sören Pirk, and Wojciech Palubicki.
 
 ![Three park designs generated from identical OSM constraints and different style prompts](teaser.jpg)
 
-GreenScapes turns an OpenStreetMap lot polygon and a natural-language style
+Greenscapes turns an OpenStreetMap lot polygon and a natural-language style
 prompt into an optimized 3D vegetation layout: a vision-language model
 (Gemini) proposes a top-down planting layout as a constrained image edit; the
 proposal becomes a 3D scene via instance extraction, metric projection, and
@@ -261,7 +261,7 @@ pytest tests/` directly if PowerShell's execution policy blocks
 
 ```bibtex
 @article{GreenScapes2026,
-  title={GreenScapes: Optimized Vegetation Configurations in Cities},
+  title={Greenscapes: Optimized Vegetation Configurations in Cities},
   author={Bartkowiak, Patryk and Marlewski, Marcin and W{\'o}jcik, Pawe{\l} and Lee, Jae Joong and Michels, Dominik L. and Benes, Bedrich and Pirk, S{\"o}ren and Palubicki, Wojciech},
   note={To appear at SIGGRAPH Asia 2026},
   year={2026}

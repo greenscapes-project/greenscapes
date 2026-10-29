@@ -1,4 +1,4 @@
-"""Fixed prompt templates of the GreenScapes VLM stage.
+"""Fixed prompt templates of the Greenscapes VLM stage.
 
 This module collects every prompt sent to Gemini by the pipeline: the layout
 generation templates, the two instance-extraction protocols (bounding boxes

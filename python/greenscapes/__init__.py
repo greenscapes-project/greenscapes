@@ -1,6 +1,6 @@
-"""GreenScapes: optimized vegetation configurations in cities.
+"""Greenscapes: optimized vegetation configurations in cities.
 
-Python components of the GreenScapes pipeline:
+Python components of the Greenscapes pipeline:
 
 - :mod:`greenscapes.pipeline`  - VLM layout generation, instance extraction,
   projection into world coordinates, feasibility repair, and viewpoint

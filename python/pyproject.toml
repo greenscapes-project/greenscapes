@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "greenscapes"
 version = "1.0.0"
-description = "GreenScapes: optimized vegetation configurations in cities (SIGGRAPH Asia 2026) - Python pipeline, acoustics, and analysis"
+description = "Greenscapes: optimized vegetation configurations in cities (SIGGRAPH Asia 2026) - Python pipeline, acoustics, and analysis"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [

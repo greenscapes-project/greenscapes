@@ -1,4 +1,4 @@
-//! GreenScapes engine: 3D scene assembly, rendering, functional metrics, and
+//! Greenscapes engine: 3D scene assembly, rendering, functional metrics, and
 //! CMA-ES refinement for urban vegetation layouts.
 //!
 //! The binary is driven by a mode name plus named flags (run `--help` for

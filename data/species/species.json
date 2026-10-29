@@ -1,5 +1,5 @@
 {
-  "description": "GreenScapes species attribute database. Each entry defines the attribute vector z = [a, b, c, k_shade, k_bio, k_ac] (paper Eq. 1), the diagonal Gaussian kernel used for GMM-based species substitution (paper Sec. 'CMA-ES Refinement'), and the acoustic descriptors from single-bounce Monte Carlo ray casting (supplementary Sec. 'Acoustic-Exposure Details').",
+  "description": "Greenscapes species attribute database. Each entry defines the attribute vector z = [a, b, c, k_shade, k_bio, k_ac] (paper Eq. 1), the diagonal Gaussian kernel used for GMM-based species substitution (paper Sec. 'CMA-ES Refinement'), and the acoustic descriptors from single-bounce Monte Carlo ray casting (supplementary Sec. 'Acoustic-Exposure Details').",
   "species": [
     {
       "name": "PlatanusXAcerifolia",

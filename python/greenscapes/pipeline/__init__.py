@@ -1,4 +1,4 @@
-"""VLM stage of the GreenScapes pipeline.
+"""VLM stage of the Greenscapes pipeline.
 
 Turns a rendered empty-parcel raster into an engine-ready vegetation layout
 (paper Sec. "Top-down Layout Generation and Instance Extraction" and overview

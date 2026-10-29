@@ -1,6 +1,6 @@
 """End-to-end VLM pipeline CLI.
 
-Runs the layout-generation half of the GreenScapes pipeline (paper overview
+Runs the layout-generation half of the Greenscapes pipeline (paper overview
 stages a-g): conditioning image + prompt -> Gemini layout proposal ->
 instance extraction -> projection into world coordinates -> feasibility
 repair -> plants JSON for the engine, plus optional viewpoint construction.

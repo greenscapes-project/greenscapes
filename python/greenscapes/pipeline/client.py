@@ -1,4 +1,4 @@
-"""Google Gemini API client helpers for the GreenScapes VLM stage.
+"""Google Gemini API client helpers for the Greenscapes VLM stage.
 
 Shared infrastructure of the pipeline's Gemini calls (paper Sec. "Top-down
 Layout Generation and Instance Extraction"): client construction from the

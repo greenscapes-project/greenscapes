@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate placeholder 3D assets and textures for the GreenScapes engine.
+"""Generate placeholder 3D assets and textures for the Greenscapes engine.
 
 The vegetation models used for the paper are commercially licensed and cannot
 be redistributed, so `engine/assets/models/` and `engine/assets/images/` are

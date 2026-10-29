@@ -2,7 +2,7 @@
 name = "greenscapes-engine"
 version = "1.0.0"
 edition = "2021"
-description = "3D scene assembly, rendering, functional metrics, and CMA-ES refinement for GreenScapes"
+description = "3D scene assembly, rendering, functional metrics, and CMA-ES refinement for Greenscapes"
 license = "MIT"
 repository = "https://github.com/greenscapes-project/greenscapes"
 
