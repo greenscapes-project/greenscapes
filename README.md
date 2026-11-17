@@ -260,11 +260,18 @@ pytest tests/` directly if PowerShell's execution policy blocks
 ## Citation
 
 ```bibtex
-@article{GreenScapes2026,
-  title={Greenscapes: Optimized Vegetation Configurations in Cities},
-  author={Bartkowiak, Patryk and Marlewski, Marcin and W{\'o}jcik, Pawe{\l} and Lee, Jae Joong and Michels, Dominik L. and Benes, Bedrich and Pirk, S{\"o}ren and Palubicki, Wojciech},
-  note={To appear at SIGGRAPH Asia 2026},
-  year={2026}
+@inproceedings{10.1145/3829340.3842288,
+  author    = {Bartkowiak, Patryk and Marlewski, Marcin and W{\'o}jcik, Pawe{\l} and Lee, Jae Joong and Michels, Dominik L. and Bene{\v{s}}, Bed{\v{r}}ich and Pirk, S{\"o}ren and Pa{\l}ubicki, Wojciech},
+  title     = {Greenscapes: Optimized Vegetation Configurations in Cities},
+  year      = {2026},
+  isbn      = {9798400728426},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  url       = {https://doi.org/10.1145/3829340.3842288},
+  doi       = {10.1145/3829340.3842288},
+  booktitle = {SIGGRAPH Asia 2026 Conference Papers},
+  location  = {Kuala Lumpur, Malaysia},
+  series    = {SA Conference Papers '26}
 }
 ```
 
